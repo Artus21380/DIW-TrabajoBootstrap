@@ -1,1 +1,488 @@
+/* Colores */
+:root {
+    --navy: #0f2942;
+    --navy-light: #1b4166;
+    --blue: #2878c7;
+    --text: #1e293b;
+    --muted: #657587;
+    --pale: #edf4fa;
+    --border: #e2eaf2;
+}
 
+/* Tipografía y estilos generales */
+body {
+    color: var(--text);
+    background: #fff;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.eyebrow,
+.text-accent {
+    color: var(--blue);
+}
+
+.eyebrow,
+.small-label,
+.cockpit small {
+    font-weight: 800;
+    letter-spacing: .12em;
+}
+
+.eyebrow {
+    font-size: .72rem;
+    letter-spacing: .16em;
+}
+
+.small-label {
+    display: block;
+    margin-bottom: .35rem;
+    color: var(--muted);
+    font-size: .67rem;
+}
+
+/* Nav y footer */
+.navbar-aero,
+.footer-aero {
+    color: #fff;
+    background: var(--navy);
+}
+
+.navbar-aero {
+    padding: 1rem 0;
+}
+
+.navbar-brand {
+    letter-spacing: .12em;
+    font-size: 1.05rem;
+}
+
+.nav-link {
+    color: #d6e0e9;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #dbb612;
+}
+
+.footer-aero a {
+    text-decoration: none;
+}
+
+.footer-aero a:hover {
+    color: #fff !important;
+}
+
+/* Botones */
+.btn-aero,
+.btn-outline-aero {
+    border: 1px solid var(--blue);
+    font-weight: 600;
+}
+
+.btn-aero {
+    color: #fff;
+    background: var(--blue);
+    padding: .75rem 1.4rem;
+}
+
+.btn-aero:hover {
+    color: #fff;
+    background: var(--navy-light);
+    border-color: var(--navy-light);
+}
+
+.btn-outline-aero {
+    color: var(--blue);
+}
+
+.btn-outline-aero:hover {
+    color: #fff;
+    background: var(--blue);
+}
+
+/* Tarjetas y contenedores */
+.destination-card,
+.feature-item,
+.price-box,
+.flight-summary,
+.seat-card,
+.booking-card,
+.info-tile {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 8px 22px rgba(15, 41, 66, 0.05);
+}
+
+/* Hero, buscador y carrusel */
+.hero-wrap {
+    background: linear-gradient(135deg, #f3f8fc 0%, #eaf3fa 100%);
+}
+
+.hero-carousel {
+    overflow: hidden;
+    border-radius: 22px;
+}
+
+.hero-carousel .carousel-caption {
+    bottom: 2rem;
+}
+
+.hero-carousel h2 {
+    font-size: clamp(1.7rem, 3vw, 2.7rem);
+}
+
+.search-panel {
+    position: relative;
+    z-index: 2;
+    margin-bottom: -2.6rem;
+    border-radius: 16px;
+    background: #fff;
+}
+
+.form-label {
+    font-size: .88rem;
+    font-weight: 600;
+}
+
+.form-control,
+.form-select {
+    border-color: #d9e2eb;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 .2rem #2878c722;
+}
+
+/* Imágenes */
+.hero-carousel .carousel-item img,
+.destination-card img,
+.flight-thumb {
+    object-fit: cover;
+}
+
+.hero-carousel .carousel-item img {
+    height: 390px;
+    filter: brightness(.78);
+}
+
+.destination-card img {
+    height: 215px;
+}
+
+.flight-thumb {
+    width: 72px;
+    height: 72px;
+    border-radius: 12px;
+    border: 2px solid var(--border);
+    filter: saturate(1.05);
+    transition: transform .2s ease, filter .2s ease;
+}
+
+.flight-thumb:hover {
+    transform: scale(1.05);
+    filter: brightness(1.06);
+}
+
+/* Secciones, destinos, ventajas y parking */
+.section-space {
+    padding: 6rem 0;
+}
+
+.section-heading p {
+    max-width: 600px;
+    margin: .7rem auto 0;
+}
+
+.badge-soft {
+    color: #1762a6;
+    background: #e7f2fc;
+}
+
+.features-section {
+    background: var(--pale);
+}
+
+.destination-card {
+    overflow: hidden;
+    transition: transform .2s, box-shadow .2s;
+}
+
+.destination-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 32px rgba(15, 41, 66, 0.1);
+}
+
+.destination-card .card-body {
+    padding: 1.35rem;
+}
+
+.feature-item,
+.price-box {
+    height: 100%;
+    padding: 1.5rem;
+}
+
+.feature-icon {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    margin-bottom: 1.2rem;
+    border-radius: 14px;
+    color: #fff;
+    background: var(--blue);
+    font-size: 1.3rem;
+    font-weight: 800;
+}
+
+.price {
+    color: var(--navy);
+    font-size: 1.45rem;
+    font-weight: 800;
+}
+
+.price small {
+    color: var(--muted);
+    font-size: .75rem;
+    font-weight: 500;
+}
+
+.price-box-featured {
+    color: #fff;
+    background: var(--navy);
+    border-color: var(--navy);
+}
+
+.price-box-featured .price small {
+    color: #c2d0dc;
+}
+
+/* Página de asiento y mapa de asientos */
+.seat-page {
+    background: #f4f7fa;
+}
+
+.flight-summary,
+.booking-card {
+    padding: 1.5rem;
+}
+
+.booking-card {
+    top: 1.5rem;
+}
+
+.seat-legend {
+    color: var(--muted);
+    font-size: .78rem;
+}
+
+.seat-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: .45rem;
+}
+
+.legend-seat {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border-radius: 5px 5px 3px 3px;
+}
+
+.plane {
+    max-width: 430px;
+    margin: auto;
+    padding: 1.2rem 1.2rem 1.5rem;
+    border: 2px solid var(--border);
+    border-radius: 48% 48% 22px 22px / 8% 8% 22px 22px;
+    background: #f9fbfd;
+}
+
+.cockpit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 75px;
+    margin-bottom: 1.5rem;
+    color: var(--muted);
+    border-bottom: 1px dashed #d4dee8;
+}
+
+.cockpit span {
+    color: var(--blue);
+    font-size: 1.5rem;
+}
+
+.cockpit small {
+    font-size: .68rem;
+}
+
+.seat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) 26px repeat(3, minmax(0, 1fr));
+    gap: .48rem .35rem;
+    align-items: center;
+}
+
+.seat-input {
+    display: none;
+}
+
+.seat {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 36px;
+    padding: .25rem .1rem;
+    border-radius: 7px 7px 4px 4px;
+    color: #1762a6;
+    font-size: .72rem;
+    font-weight: 700;
+    cursor: pointer;
+    user-select: none;
+}
+
+/* Leyenda y mapa de asientos */
+.legend-seat,
+.legend-seat.available,
+.seat {
+    background: #e8f2fc;
+    border: 1px solid #8bb9e5;
+}
+
+.legend-seat.premium,
+.seat.premium {
+    background: #fff1d7;
+    border-color: #e7b85d;
+    color: #94620d;
+}
+
+.legend-seat.selected,
+.seat-input:checked+.seat {
+    color: #fff;
+    background: var(--blue);
+    border-color: var(--blue);
+}
+
+.seat-input:checked+.seat.premium {
+    color: #fff;
+    background: #c68a20;
+    border-color: #c68a20;
+}
+
+.legend-seat.occupied,
+.seat-input:disabled+.seat {
+    color: #9aa6b2;
+    background: #dfe5eb;
+    border-color: #d0d8e0;
+    cursor: not-allowed;
+}
+
+.aisle {
+    grid-column: 4;
+    text-align: center;
+    color: #94a3b8;
+    font-size: .7rem;
+    font-weight: 700;
+}
+
+/* Resumen de compra y ficha técnica */
+.summary-line {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: .9rem 0;
+    border-bottom: 1px solid #edf1f5;
+    color: var(--muted);
+    font-size: .9rem;
+}
+
+.summary-line strong {
+    color: var(--text);
+    text-align: right;
+}
+
+.total-price {
+    color: var(--blue);
+    font-size: 1.8rem;
+    font-weight: 800;
+}
+
+.price-notice {
+    padding: .85rem 1rem;
+    border-left: 3px solid var(--blue);
+    border-radius: 8px;
+    background: var(--pale);
+    color: #475569;
+    font-size: .8rem;
+    line-height: 1.45;
+}
+
+.info-tile {
+    display: flex;
+    flex-direction: column;
+    gap: .3rem;
+    padding: 1.2rem;
+}
+
+.info-tile>strong {
+    color: var(--navy);
+    font-size: 1rem;
+}
+
+.info-tile small {
+    color: var(--muted);
+}
+
+/* Propiedades de la tabla de la página de asientos */
+.aero-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .92rem;
+}
+
+.aero-table th,
+.aero-table td {
+    padding: .85rem 1rem;
+}
+
+.aero-table thead th {
+    background: var(--navy);
+    color: #fff;
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    text-align: left;
+    border-bottom: 2px solid var(--blue);
+}
+
+.aero-table tbody td {
+    border-bottom: 1px solid var(--border);
+    vertical-align: middle;
+}
+
+.aero-table tbody tr:nth-child(even) {
+    background: #f8fbfe;
+}
+
+.aero-table tbody td:first-child {
+    font-weight: 600;
+    color: var(--navy);
+}
+
+.aero-table th:last-child,
+.aero-table td:last-child {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.aero-table tbody td:last-child {
+    font-weight: 700;
+    color: var(--blue);
+}
